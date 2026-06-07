@@ -9,12 +9,10 @@ body {
     align-items: center;
 
     h1 {
-        color: #48872b;
+        color: #FFFFFF;
     }
 
 }
-
-
 
 .container {
     background-color: #253d2c;
@@ -47,10 +45,13 @@ body {
     padding: 5px 10px;
     border-radius: 5px;
     margin: 20px 0;
-    background-color: #39542c;
+    background-color:#3f6b2a;
 
     p {
         color: #ffffe3;
     }
-
+}
+.link:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
 }
